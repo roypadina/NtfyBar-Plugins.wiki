@@ -63,7 +63,7 @@ Each provider:
 | `kind` | `condition` or `action` |
 | `name`, `description` | shown in the rule editor, description up to 120 characters |
 | `function` | a global function in the entry file |
-| `params` | optional `{key, label, kind, placeholder}`; `kind` is `text`, `number`, `bool` or `topic` |
+| `params` | optional `{key, label, kind, placeholder}`; `kind` is `text`, `number`, `bool`, `topic`, or (1.1+) `choice` with `"choices": ["a", "b"]` (2–20 values) |
 
 A package with an invalid manifest is not loaded. A broken provider is skipped on its own. The Plugins tab lists every problem.
 

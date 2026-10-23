@@ -25,7 +25,7 @@ Grants belong to one copy of a plugin. A local folder with the same id as an ins
 
 **`ntfy.topics()`** needs `topics.read`. Returns `[{id, label}]`.
 
-**`ntfy.publish({topicId, message, title?, priority?, tags?, click?})`** needs `publish`. Sends to one of the user's topics and returns `true` when queued. `message` is required (up to 4096 characters). `priority` is 1 to 5 (default 3) and is lowered during quiet hours. `tags` up to 10. `click` only if http/https. NtfyBar recognises its own messages when they come back and runs no rules on them.
+**`ntfy.publish({topicId, message, title?, priority?, tags?, click?, delay?})`** needs `publish`. Sends to one of the user's topics and returns `true` when queued. `message` is required (up to 4096 characters). `priority` is 1 to 5 (default 3) and is lowered during quiet hours. `tags` up to 10. `click` only if http/https. NtfyBar recognises its own messages when they come back and runs no rules on them — except scheduled ones: `delay` (1.1+, 10 s – 3 days) has the server deliver it later, and then it runs rules like any message (that's how Alert Card's Snooze works).
 
 **`ntfy.copy(text)`** needs `clipboard.write`. Replaces the clipboard (up to 1 MB).
 

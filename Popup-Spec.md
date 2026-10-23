@@ -9,6 +9,8 @@ return {
     icon: "checkmark.seal",            // optional SF Symbol name
     accent: "success",                 // info (default) | success | warning | critical
     timeoutSec: 30,                    // optional, 0 to 600; 0 or missing = stays
+    position: "topRight",              // optional (1.1+): topCenter | topRight; missing = the topic's setting
+    level: "overFullScreen",           // optional (1.1+): floating | overFullScreen
     blocks: [
       { text: "Build **#482** is live." },                     // markdown, up to 4096 characters
       { kv: [["Branch", "main"], ["Took", "3 m 12 s"]] },       // table, up to 50 rows
